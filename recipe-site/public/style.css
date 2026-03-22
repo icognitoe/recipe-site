@@ -1,0 +1,189 @@
+/* ================================================================
+   RecipeHub — Custom Stylesheet
+   Sits on top of Bootstrap 5. Only overrides what Bootstrap
+   doesn't cover. Keep this file focused and clean.
+   ================================================================ */
+
+/* ── GLOBAL ───────────────────────────────────────────────────── */
+body {
+  background-color: #f8f8f6;
+  color: #222;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+a {
+  color: #222;
+}
+
+a:hover {
+  color: #555;
+}
+
+/* ── NAVBAR ───────────────────────────────────────────────────── */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Search dropdown sits below the search input */
+.search-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  max-height: 360px;
+  overflow-y: auto;
+  border-radius: 0 0 8px 8px;
+  background: #fff;
+}
+
+/* ── RECIPE CARDS ─────────────────────────────────────────────── */
+.recipe-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #e8e8e8;
+}
+
+.recipe-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12) !important;
+}
+
+.recipe-card .card-img-top {
+  transition: opacity 0.2s ease;
+}
+
+.recipe-card:hover .card-img-top {
+  opacity: 0.92;
+}
+
+/* ── RECIPE VIEW PAGE ─────────────────────────────────────────── */
+.recipe-instructions {
+  line-height: 1.9;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+/* Each line break becomes a visual step */
+.recipe-instructions br {
+  display: block;
+  margin-bottom: 0.6rem;
+  content: '';
+}
+
+/* ── FORMS ────────────────────────────────────────────────────── */
+.form-control:focus,
+.form-select:focus {
+  border-color: #222;
+  box-shadow: 0 0 0 0.2rem rgba(0,0,0,0.1);
+}
+
+/* Ingredient rows — keep the remove button vertically centred */
+.ingredient-row {
+  position: relative;
+}
+
+/* Autocomplete suggestions box */
+.autocomplete-suggestions {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #dee2e6;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+}
+
+.autocomplete-suggestions .list-group-item {
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+/* ── NUTRITION PANEL ──────────────────────────────────────────── */
+#nutrition-panel .border-bottom:last-child {
+  border-bottom: none !important;
+}
+
+/* ── HERO SECTION ─────────────────────────────────────────────── */
+.p-5.bg-light.rounded-3 {
+  background-color: #fff !important;
+  border: 1px solid #e8e8e8;
+}
+
+/* ── BADGES ───────────────────────────────────────────────────── */
+.badge.bg-secondary {
+  background-color: #555 !important;
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+/* ── BUTTONS ──────────────────────────────────────────────────── */
+.btn-dark {
+  background-color: #222;
+  border-color: #222;
+}
+
+.btn-dark:hover {
+  background-color: #444;
+  border-color: #444;
+}
+
+/* ── FAVOURITE BUTTON ANIMATION ───────────────────────────────── */
+#fav-btn {
+  transition: all 0.2s ease;
+}
+
+#fav-btn:active {
+  transform: scale(0.92);
+}
+
+/* ── STATS BAR (recipe view) ──────────────────────────────────── */
+.d-flex.bg-light.rounded-3 {
+  background-color: #f4f4f2 !important;
+}
+
+/* ── PROFILE TABS ─────────────────────────────────────────────── */
+.nav-tabs .nav-link {
+  color: #555;
+  border-radius: 6px 6px 0 0;
+}
+
+.nav-tabs .nav-link.active {
+  color: #222;
+  font-weight: 600;
+  border-bottom-color: #fff;
+}
+
+/* ── FOOTER ───────────────────────────────────────────────────── */
+footer {
+  margin-top: auto;
+}
+
+/* ── CAMERA PREVIEW ───────────────────────────────────────────── */
+#camera-preview {
+  border-radius: 8px;
+  border: 2px solid #dee2e6;
+}
+
+/* ── RESPONSIVE TWEAKS ────────────────────────────────────────── */
+
+/* On small screens, search bar takes full width */
+@media (max-width: 991px) {
+  .navbar .mx-auto {
+    width: 100% !important;
+    margin: 8px 0 !important;
+    order: 3;
+  }
+
+  .search-dropdown {
+    position: relative;
+    top: 0;
+    border-radius: 6px;
+  }
+}
+
+/* Slightly smaller card images on mobile */
+@media (max-width: 576px) {
+  .recipe-card .card-img-top {
+    height: 160px !important;
+  }
+}
