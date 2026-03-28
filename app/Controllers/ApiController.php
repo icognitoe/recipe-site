@@ -71,5 +71,94 @@ class ApiController extends BaseController
         return $this->response->setJSON(['status' => 'saved', 'message' => 'Saved to favourites']);
     }
 
-    
+    /**
+     * Nutrition estimates from Spoonacular (server-side proxy; key stays off the client).
+     * GET /api/nutrition/{recipeId}
+     */
+    public function nutrition(int $recipeId)
+    {
+        $recipe = (new RecipeModel())->find($recipeId);
+
+        if (! $recipe) {
+            return $this->response->setStatusCode(404)->setJSON(['error' => 'Recipe not found.']);
+        }
+
+        $apiKey = env('spoonacular.apiKey', '');
+        if (is_string($apiKey)) {
+            $apiKey = trim($apiKey, " \t\n\r\0\x0B'\"");
+        }
+
+        if ($apiKey === '' || strcasecmp($apiKey, 'YOUR_API_KEY_HERE') === 0) {
+            return $this->response->setJSON([
+                'error' => 'Spoonacular API key is not set. Add spoonacular.apiKey to the .env file in the project root (see env file for an example).',
+            ]);
+        }
+
+        $query = urlencode((string) $recipe['title']);
+        $url   = 'https://api.spoonacular.com/recipes/complexSearch'
+            . '?query=' . $query
+            . '&addRecipeNutrition=true'
+            . '&number=1'
+            . '&apiKey=' . urlencode($apiKey);
+
+        $verifySsl = filter_var(env('spoonacular.verifySSL', 'true'), FILTER_VALIDATE_BOOLEAN);
+
+        $ch = curl_init($url);
+        if ($ch === false) {
+            return $this->response->setJSON(['error' => 'Could not start HTTP request.']);
+        }
+
+        curl_setopt_array($ch, [
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_TIMEOUT        => 20,
+            CURLOPT_FOLLOWLOCATION => true,
+            CURLOPT_SSL_VERIFYPEER => $verifySsl,
+        ]);
+
+        $response = curl_exec($ch);
+        $curlErr  = curl_error($ch);
+        $httpCode = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        curl_close($ch);
+
+        if ($response === false || $response === '') {
+            return $this->response->setJSON([
+                'error' => 'Could not reach nutrition service.' . ($curlErr !== '' ? ' (' . $curlErr . ')' : ''),
+            ]);
+        }
+
+        $data = json_decode($response, true);
+        if (! is_array($data)) {
+            return $this->response->setJSON(['error' => 'Invalid response from nutrition service.']);
+        }
+
+        if ($httpCode === 401 || $httpCode === 403) {
+            return $this->response->setJSON(['error' => 'Nutrition API rejected the request (check your API key).']);
+        }
+
+        if ($httpCode !== 200) {
+            $msg = $data['message'] ?? $data['status'] ?? 'HTTP ' . $httpCode;
+
+            return $this->response->setJSON(['error' => 'Nutrition service error: ' . $msg]);
+        }
+
+        $results = $data['results'] ?? [];
+        if ($results === []) {
+            return $this->response->setJSON([
+                'error' => 'No matching recipe was found for nutrition data. Try a clearer recipe title.',
+            ]);
+        }
+
+        $nutrients = $results[0]['nutrition']['nutrients'] ?? [];
+        if ($nutrients === []) {
+            return $this->response->setJSON(['error' => 'No nutrient breakdown returned for this recipe.']);
+        }
+
+        $wanted = ['Calories', 'Protein', 'Fat', 'Carbohydrates', 'Fiber', 'Sugar', 'Sodium'];
+        $filtered = array_values(array_filter(
+            $nutrients,
+            static fn ($n) => is_array($n) && isset($n['name']) && in_array($n['name'], $wanted, true)
+        ));
+
+        return $this->response->setJSON($filtered);
+    }
 }

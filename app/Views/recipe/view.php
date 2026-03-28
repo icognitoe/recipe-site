@@ -101,6 +101,20 @@
   <!-- ── RIGHT: Sidebar ───────────────────────────────────────── -->
   <div class="col-lg-4">
 
+    <!-- Nutrition (Spoonacular via server proxy) -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-header bg-white fw-semibold">
+        <i class="bi bi-heart-pulse me-2 text-danger"></i>Nutrition info
+        <span class="text-muted small fw-normal ms-1">(estimate per serving)</span>
+      </div>
+      <div class="card-body" id="nutrition-panel">
+        <div class="text-center text-muted py-3">
+          <div class="spinner-border spinner-border-sm me-2" role="status"></div>
+          Loading nutrition data…
+        </div>
+      </div>
+    </div>
+
     <!-- Recently viewed (populated from localStorage by footer.php) -->
     <div class="card shadow-sm mb-4">
       <div class="card-header bg-white fw-semibold">
@@ -126,6 +140,44 @@
   localStorage.setItem('recentRecipes', JSON.stringify(recent));
 })();
 
+// Nutrition from Spoonacular (PHP proxy — keeps API key on server)
+fetch('<?= base_url('api/nutrition/' . (int) $recipe['id']) ?>')
+  .then(r => r.json())
+  .then(data => {
+    const panel = document.getElementById('nutrition-panel');
+    if (!panel) return;
+    if (data.error) {
+      panel.innerHTML = '<p class="text-muted small mb-0">' + escapeHtml(data.error) + '</p>';
+      return;
+    }
+    if (!Array.isArray(data) || !data.length) {
+      panel.innerHTML = '<p class="text-muted small mb-0">Nutrition data not available.</p>';
+      return;
+    }
+    const wanted = ['Calories', 'Protein', 'Fat', 'Carbohydrates', 'Fiber'];
+    const rows = data
+      .filter(n => wanted.includes(n.name))
+      .map(n => {
+        const amt = typeof n.amount === 'number' ? Math.round(n.amount * 10) / 10 : n.amount;
+        const unit = n.unit || '';
+        return '<div class="d-flex justify-content-between py-1 border-bottom">' +
+          '<span class="text-muted small">' + escapeHtml(n.name) + '</span>' +
+          '<span class="fw-semibold small">' + escapeHtml(String(amt)) + escapeHtml(unit) + '</span></div>';
+      }).join('');
+    panel.innerHTML = rows || '<p class="text-muted small mb-0">No matching nutrients returned.</p>';
+  })
+  .catch(() => {
+    const panel = document.getElementById('nutrition-panel');
+    if (panel) {
+      panel.innerHTML = '<p class="text-muted small mb-0">Could not load nutrition data.</p>';
+    }
+  });
+
+function escapeHtml(s) {
+  const d = document.createElement('div');
+  d.textContent = s;
+  return d.innerHTML;
+}
 
 // Favourite button toggle
 const favBtn = document.getElementById('fav-btn');

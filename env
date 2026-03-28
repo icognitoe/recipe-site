@@ -61,6 +61,16 @@ database.default.port = 3306
 # session.savePath = null
 session.savePath = C:\xampp\htdocs\recipe-site\writable\session
 #--------------------------------------------------------------------
+# SPOONACULAR (nutrition panel on recipe detail pages)
+# Get a key: https://spoonacular.com/food-api/console#Dashboard
+# After copying this file to `.env`, set your key below.
+#--------------------------------------------------------------------
+
+# spoonacular.apiKey = your_key_here
+# If HTTPS/curl fails on XAMPP (Windows), uncomment:
+# spoonacular.verifySSL = false
+
+#--------------------------------------------------------------------
 # LOGGER
 #--------------------------------------------------------------------
 

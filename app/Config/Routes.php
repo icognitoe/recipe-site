@@ -33,3 +33,4 @@ $routes->get('user/profile',                     'UserController::profile');
 $routes->get('api/search',           'ApiController::search');
 $routes->post('api/favourite',       'ApiController::favourite');
 $routes->get('api/autocomplete',     'ApiController::autocomplete');
+$routes->get('api/nutrition/(:num)', 'ApiController::nutrition/$1');
