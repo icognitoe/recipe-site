@@ -8,18 +8,19 @@ use App\Models\FavouriteModel;
 
 class UserController extends BaseController
 {
+    // ────────────────────────────────────────────────────────────
     // REGISTER
+    // ────────────────────────────────────────────────────────────
     public function register()
     {
-        // If already logged in, send them home
-        if (session()->get('user_id')) {
-            return redirect()->to('/');
+        // Already logged in — go home
+        if (session()->get('logged_in')) {
+            return redirect()->to(base_url('/'));
         }
 
         $data = ['title' => 'Register', 'errors' => []];
 
         if ($this->request->getMethod() === 'post') {
-            $model = new UserModel();
 
             $rules = [
                 'username' => 'required|min_length[3]|max_length[50]|is_unique[users.username]',
@@ -39,7 +40,7 @@ class UserController extends BaseController
                 return view('user/register', $data);
             }
 
-            // Hash the password — never store plain text
+            $model = new UserModel();
             $model->insert([
                 'username' => $this->request->getPost('username'),
                 'email'    => $this->request->getPost('email'),
@@ -49,26 +50,30 @@ class UserController extends BaseController
                 ),
             ]);
 
-            // Log them straight in after registering
+            // Log them in straight after registering
             $user = $model->findByEmail($this->request->getPost('email'));
+
             session()->set([
-                'user_id'  => $user['id'],
-                'username' => $user['username'],
+                'user_id'   => $user['id'],
+                'username'  => $user['username'],
                 'logged_in' => true,
             ]);
 
-            return redirect()->to('/')->with('success', 'Welcome to RecipeHub, ' . $user['username'] . '!');
+            session()->setFlashdata('success', 'Welcome to RecipeHub, ' . $user['username'] . '! You are now logged in.');
+
+            return redirect()->to(base_url('/'));
         }
 
         return view('user/register', $data);
     }
 
+    // ────────────────────────────────────────────────────────────
     // LOGIN
-
+    // ────────────────────────────────────────────────────────────
     public function login()
     {
-        if (session()->get('user_id')) {
-            return redirect()->to('/');
+        if (session()->get('logged_in')) {
+            return redirect()->to(base_url('/'));
         }
 
         $data = ['title' => 'Login', 'errors' => []];
@@ -80,39 +85,43 @@ class UserController extends BaseController
 
             $user = $model->findByEmail($email);
 
-            // Check user exists AND password matches hash
             if (! $user || ! password_verify($pass, $user['password'])) {
-                $data['errors']['login'] = 'Invalid email or password.';
+                $data['errors']['login'] = 'Invalid email or password. Please try again.';
                 return view('user/login', $data);
             }
 
-            // Store user info in session
             session()->set([
                 'user_id'   => $user['id'],
                 'username'  => $user['username'],
                 'logged_in' => true,
             ]);
 
-            return redirect()->to('/')->with('success', 'Welcome back, ' . $user['username'] . '!');
+            session()->setFlashdata('success', 'Welcome back, ' . $user['username'] . '! You are now logged in.');
+
+            return redirect()->to(base_url('/'));
         }
 
         return view('user/login', $data);
     }
 
+    // ────────────────────────────────────────────────────────────
     // LOGOUT
+    // ────────────────────────────────────────────────────────────
     public function logout()
     {
         session()->destroy();
-        return redirect()->to('/user/login')->with('success', 'You have been logged out.');
+        session()->setFlashdata('success', 'You have been logged out successfully.');
+        return redirect()->to(base_url('user/login'));
     }
 
-
-    // PROFILE — shows user's own recipes and favourites
-    
+    // ────────────────────────────────────────────────────────────
+    // PROFILE
+    // ────────────────────────────────────────────────────────────
     public function profile()
     {
-        if (! session()->get('user_id')) {
-            return redirect()->to('/user/login');
+        if (! session()->get('logged_in')) {
+            session()->setFlashdata('error', 'Please log in to view your profile.');
+            return redirect()->to(base_url('user/login'));
         }
 
         $userId = session()->get('user_id');

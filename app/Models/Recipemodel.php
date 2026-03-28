@@ -12,11 +12,11 @@ class RecipeModel extends Model
         'user_id', 'category_id', 'title', 'description',
         'instructions', 'image', 'prep_time', 'cook_time', 'servings'
     ];
-    protected $useTimestamps = true;
-    protected $createdField  = 'created_at';
-    protected $updatedField  = '';
 
-    //Get a single recipe with its author and category name 
+    // Let the DB handle created_at via DEFAULT CURRENT_TIMESTAMP
+    protected $useTimestamps  = false;
+    protected $skipValidation = true;
+
     public function getWithDetails(int $id): ?array
     {
         return $this->db->table('recipes r')
@@ -28,7 +28,6 @@ class RecipeModel extends Model
             ->getRowArray();
     }
 
-    //Get all recipes with author + category, newest first 
     public function getAllWithDetails(): array
     {
         return $this->db->table('recipes r')
@@ -40,7 +39,6 @@ class RecipeModel extends Model
             ->getResultArray();
     }
 
-    //Get recipes by a specific user 
     public function getByUser(int $userId): array
     {
         return $this->where('user_id', $userId)
@@ -48,7 +46,6 @@ class RecipeModel extends Model
             ->findAll();
     }
 
-    //Live search used by the Ajax search endpoint
     public function search(string $term): array
     {
         return $this->db->table('recipes r')
@@ -61,7 +58,6 @@ class RecipeModel extends Model
             ->getResultArray();
     }
 
-    //Filter by category 
     public function getByCategory(int $categoryId): array
     {
         return $this->db->table('recipes r')

@@ -1,0 +1,1584 @@
+ERROR - 2026-03-23 13:18:44 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 13:18:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 13:18:44 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 13:18:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 13:18:56 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 13:18:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 13:18:57 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 13:18:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 14:18:51 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 14:18:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 14:18:51 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 14:18:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 14:19:02 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 14:19:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 14:19:02 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 14:19:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 14:51:02 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 14:51:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 14:51:05 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 14:51:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 14:58:11 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 14:58:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:12:08 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:12:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:12:08 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:12:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:24:59 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:24:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:00 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:01 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:12 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:13 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:13 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:13 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:13 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:14 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:25:14 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:25:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:29:16 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:29:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:29:18 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:29:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:29:19 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:29:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:29:25 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:29:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:32:53 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:32:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:43:02 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:43:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:43:16 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:43:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:43:18 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:43:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:43:21 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:43:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-23 15:43:31 --> Error connecting to the database: TypeError: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db2210131', '3306', '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-23 15:43:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: mysqli::real_connect(): Argument #5 ($port) must be of type ?int, string given
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

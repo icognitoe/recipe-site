@@ -1,0 +1,1632 @@
+ERROR - 2026-03-22 12:20:18 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:20:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:20:23 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:20:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:20:46 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:20:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:20:50 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:20:50 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:20:55 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:20:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:21:21 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:21:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:21:39 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:21:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:25:27 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:25:27 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:28:16 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:28:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(69): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:28:47 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:28:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:28:54 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:28:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:30:42 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:30:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:30:43 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:30:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:30:49 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:30:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:30:57 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:30:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:37:43 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:37:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:37:48 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:37:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(71): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:39:32 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:39:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:39:44 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:39:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:40:43 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:40:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:40:45 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:40:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:40:47 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:40:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:41:04 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:41:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:41:11 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:41:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:41:12 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:41:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:44:01 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:44:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:44:04 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:44:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:44:05 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:44:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:44:32 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:44:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:44:37 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:44:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:47:58 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:47:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:48:00 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:48:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:48:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:48:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-03-22 12:48:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user '2210131'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '2210131', Object(SensitiveParameterValue), 'db2210131', NULL, '', 0)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#4 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\recipe-site\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\recipe-site\system\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\recipe-site\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `...', Array, false)
+#3 C:\xampp\htdocs\recipe-site\app\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\recipe-site\app\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+#5 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(951): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\recipe-site\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\recipe-site\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\recipe-site\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\recipe-site\public\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2026-03-22 12:48:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 3 APPPATH\Models\Recipemodel.php(39): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
