@@ -9,7 +9,7 @@ use App\Models\FavouriteModel;
 
 class RecipeController extends BaseController
 {
-    // ── Redirect if not logged in ─────────────────────────────────
+    // Redirect if not logged in 
     private function requireLogin()
     {
         if (! session()->get('logged_in')) {
@@ -19,9 +19,7 @@ class RecipeController extends BaseController
         return null;
     }
 
-    // ────────────────────────────────────────────────────────────
     // INDEX — browse all recipes
-    // ────────────────────────────────────────────────────────────
     public function index()
     {
         $recipeModel   = new RecipeModel();
@@ -40,9 +38,7 @@ class RecipeController extends BaseController
         return view('recipe/index', $data);
     }
 
-    // ────────────────────────────────────────────────────────────
     // VIEW — single recipe
-    // ────────────────────────────────────────────────────────────
     public function view(int $id)
     {
         $recipe = (new RecipeModel())->getWithDetails($id);
@@ -66,9 +62,7 @@ class RecipeController extends BaseController
         return view('recipe/view', $data);
     }
 
-    // ────────────────────────────────────────────────────────────
     // ADD
-    // ────────────────────────────────────────────────────────────
     public function add()
     {
         if ($redirect = $this->requireLogin()) return $redirect;
@@ -79,7 +73,7 @@ class RecipeController extends BaseController
             'errors'     => [],
         ];
 
-        if ($this->request->getMethod() === 'post') {
+        if ($this->request->getMethod() === 'POST') {
 
             $rules = [
                 'title'        => 'required|min_length[3]|max_length[150]',
@@ -119,9 +113,7 @@ class RecipeController extends BaseController
         return view('recipe/add', $data);
     }
 
-    // ────────────────────────────────────────────────────────────
     // EDIT
-    // ────────────────────────────────────────────────────────────
     public function edit(int $id)
     {
         if ($redirect = $this->requireLogin()) return $redirect;
@@ -146,7 +138,7 @@ class RecipeController extends BaseController
             'errors'      => [],
         ];
 
-        if ($this->request->getMethod() === 'post') {
+        if ($this->request->getMethod() === 'POST') {
 
             $rules = [
                 'title'        => 'required|min_length[3]|max_length[150]',
@@ -185,9 +177,8 @@ class RecipeController extends BaseController
         return view('recipe/edit', $data);
     }
 
-    // ────────────────────────────────────────────────────────────
     // DELETE
-    // ────────────────────────────────────────────────────────────
+
     public function delete(int $id)
     {
         if ($redirect = $this->requireLogin()) return $redirect;
@@ -210,9 +201,8 @@ class RecipeController extends BaseController
         return redirect()->to(base_url('recipes'));
     }
 
-    // ────────────────────────────────────────────────────────────
     // PRIVATE HELPERS
-    // ────────────────────────────────────────────────────────────
+
     private function handleImageUpload(): ?string
     {
         // Camera capture (base64)

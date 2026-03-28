@@ -8,9 +8,7 @@ use App\Models\FavouriteModel;
 
 class UserController extends BaseController
 {
-    // ────────────────────────────────────────────────────────────
     // REGISTER
-    // ────────────────────────────────────────────────────────────
     public function register()
     {
         // Already logged in — go home
@@ -20,7 +18,7 @@ class UserController extends BaseController
 
         $data = ['title' => 'Register', 'errors' => []];
 
-        if ($this->request->getMethod() === 'post') {
+        if ($this->request->getMethod() === 'POST') {
 
             $rules = [
                 'username' => 'required|min_length[3]|max_length[50]|is_unique[users.username]',
@@ -67,9 +65,7 @@ class UserController extends BaseController
         return view('user/register', $data);
     }
 
-    // ────────────────────────────────────────────────────────────
     // LOGIN
-    // ────────────────────────────────────────────────────────────
     public function login()
     {
         if (session()->get('logged_in')) {
@@ -78,7 +74,7 @@ class UserController extends BaseController
 
         $data = ['title' => 'Login', 'errors' => []];
 
-        if ($this->request->getMethod() === 'post') {
+        if ($this->request->getMethod() === 'POST') {
             $model = new UserModel();
             $email = $this->request->getPost('email');
             $pass  = $this->request->getPost('password');
@@ -104,9 +100,7 @@ class UserController extends BaseController
         return view('user/login', $data);
     }
 
-    // ────────────────────────────────────────────────────────────
     // LOGOUT
-    // ────────────────────────────────────────────────────────────
     public function logout()
     {
         session()->destroy();
@@ -114,9 +108,7 @@ class UserController extends BaseController
         return redirect()->to(base_url('user/login'));
     }
 
-    // ────────────────────────────────────────────────────────────
     // PROFILE
-    // ────────────────────────────────────────────────────────────
     public function profile()
     {
         if (! session()->get('logged_in')) {

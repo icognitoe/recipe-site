@@ -4,73 +4,43 @@ namespace App\Models;
 
 use CodeIgniter\Model;
 
-class RecipeModel extends Model
+class IngredientModel extends Model
 {
-    protected $table         = 'recipes';
+    protected $table         = 'ingredients';
     protected $primaryKey    = 'id';
-    protected $allowedFields = [
-        'user_id', 'category_id', 'title', 'description',
-        'instructions', 'image', 'prep_time', 'cook_time', 'servings'
-    ];
-    protected $useTimestamps = true;
-    protected $createdField  = 'created_at';
-    protected $updatedField  = '';
+    protected $allowedFields = ['recipe_id', 'name', 'quantity', 'unit'];
+    protected $useTimestamps = false;
+    protected $skipValidation = true;
 
-    //Get a single recipe with its author and category name 
-    public function getWithDetails(int $id): ?array
+    /** Suggestions for /api/autocomplete (rows must include a `name` column). */
+    public function getUniqueNames(string $term): array
     {
-        return $this->db->table('recipes r')
-            ->select('r.*, u.username, c.name AS category_name')
-            ->join('users u', 'u.id = r.user_id')
-            ->join('categories c', 'c.id = r.category_id')
-            ->where('r.id', $id)
-            ->get()
-            ->getRowArray();
-    }
+        $term = trim($term);
+        if ($term === '') {
+            return [];
+        }
 
-    //Get all recipes with author + category, newest first
-    public function getAllWithDetails(): array
-    {
-        return $this->db->table('recipes r')
-            ->select('r.*, u.username, c.name AS category_name')
-            ->join('users u', 'u.id = r.user_id')
-            ->join('categories c', 'c.id = r.category_id')
-            ->orderBy('r.created_at', 'DESC')
+        return $this->builder()
+            ->select('name')
+            ->distinct()
+            ->like('name', $term)
+            ->orderBy('name', 'ASC')
+            ->limit(20)
             ->get()
             ->getResultArray();
     }
 
-    //Get recipes by a specific user 
-    public function getByUser(int $userId): array
+    /** All ingredient rows for one recipe (used on view/edit). */
+    public function getForRecipe(int $recipeId): array
     {
-        return $this->where('user_id', $userId)
-            ->orderBy('created_at', 'DESC')
+        return $this->where('recipe_id', $recipeId)
+            ->orderBy('id', 'ASC')
             ->findAll();
     }
 
-    //Live search used by the Ajax search endpoint
-    public function search(string $term): array
+    /** Remove all ingredients before re-saving on edit. */
+    public function deleteForRecipe(int $recipeId): void
     {
-        return $this->db->table('recipes r')
-            ->select('r.id, r.title, r.image, c.name AS category_name')
-            ->join('categories c', 'c.id = r.category_id')
-            ->like('r.title', $term)
-            ->orLike('r.description', $term)
-            ->limit(8)
-            ->get()
-            ->getResultArray();
-    }
-
-    //Filter by category
-    public function getByCategory(int $categoryId): array
-    {
-        return $this->db->table('recipes r')
-            ->select('r.*, u.username, c.name AS category_name')
-            ->join('users u', 'u.id = r.user_id')
-            ->join('categories c', 'c.id = r.category_id')
-            ->where('r.category_id', $categoryId)
-            ->orderBy('r.created_at', 'DESC')
-            ->get()
-            ->getResultArray();
+        $this->where('recipe_id', $recipeId)->delete();
     }
 }

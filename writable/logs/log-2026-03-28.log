@@ -1,0 +1,190 @@
+ERROR - 2026-03-28 15:44:33 --> MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\Recipemodel.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:44:33 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 724.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 2 APPPATH\Models\Recipemodel.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:44:33 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 4 APPPATH\Models\Recipemodel.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:44:33 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(769): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(686): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `r`.*, `u`.`username`, `c`.`name` AS `category_name`
+FROM `recipes` `r`
+JOIN `users` `u` ON `u`.`id` = `r`.`user_id`
+JOIN `categories` `c` ON `c`.`id` = `r`.`category_id`
+ORDER BY `r`.`created_at` DESC', [], false)
+ 5 APPPATH\Models\Recipemodel.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(14): App\Models\RecipeModel->getAllWithDetails()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:48:14 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:48:15 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:48:16 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:48:16 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:48:19 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:52:08 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:52:24 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:52:39 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:52:39 --> Error: Class "App\Models\IngredientModel" not found
+[Method: GET, Route: api/autocomplete]
+in APPPATH\Controllers\ApiController.php on line 38.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\ApiController->autocomplete()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ApiController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(72): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-03-28 15:54:32 --> ErrorException: Cannot declare class App\Models\RecipeModel, because the name is already in use
+[Method: POST, Route: recipe/add]
+in APPPATH\Models\IngredientModel.php on line 7.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-03-28 15:55:13 --> ErrorException: Cannot declare class App\Models\RecipeModel, because the name is already in use
+[Method: POST, Route: recipe/add]
+in APPPATH\Models\IngredientModel.php on line 7.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

@@ -101,20 +101,6 @@
   <!-- ── RIGHT: Sidebar ───────────────────────────────────────── -->
   <div class="col-lg-4">
 
-    <!-- Nutrition panel (filled by Ajax from Spoonacular) -->
-    <div class="card shadow-sm mb-4">
-      <div class="card-header bg-white fw-semibold">
-        <i class="bi bi-heart-pulse me-2 text-danger"></i>Nutrition Info
-        <span class="text-muted small fw-normal ms-1">(per serving)</span>
-      </div>
-      <div class="card-body" id="nutrition-panel">
-        <div class="text-center text-muted py-3">
-          <div class="spinner-border spinner-border-sm me-2" role="status"></div>
-          Loading nutrition data...
-        </div>
-      </div>
-    </div>
-
     <!-- Recently viewed (populated from localStorage by footer.php) -->
     <div class="card shadow-sm mb-4">
       <div class="card-header bg-white fw-semibold">
@@ -140,31 +126,8 @@
   localStorage.setItem('recentRecipes', JSON.stringify(recent));
 })();
 
-// ── Fetch nutrition from Spoonacular via our PHP proxy ────────────
-fetch('<?= base_url('api/nutrition/' . $recipe['id']) ?>')
-  .then(r => r.json())
-  .then(data => {
-    const panel = document.getElementById('nutrition-panel');
-    if (data.error || !data.length) {
-      panel.innerHTML = '<p class="text-muted small mb-0">Nutrition data not available.</p>';
-      return;
-    }
-    const wanted = ['Calories', 'Protein', 'Fat', 'Carbohydrates', 'Fiber'];
-    const rows   = data
-      .filter(n => wanted.includes(n.name))
-      .map(n => `
-        <div class="d-flex justify-content-between py-1 border-bottom">
-          <span class="text-muted small">${n.name}</span>
-          <span class="fw-semibold small">${Math.round(n.amount)}${n.unit}</span>
-        </div>`).join('');
-    panel.innerHTML = rows || '<p class="text-muted small mb-0">No data available.</p>';
-  })
-  .catch(() => {
-    document.getElementById('nutrition-panel').innerHTML =
-      '<p class="text-muted small mb-0">Could not load nutrition data.</p>';
-  });
 
-// ── Favourite button toggle ───────────────────────────────────────
+// Favourite button toggle
 const favBtn = document.getElementById('fav-btn');
 if (favBtn) {
   favBtn.addEventListener('click', function () {
